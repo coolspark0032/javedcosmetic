@@ -2,11 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 @theme {
-  --font-sans: "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  --font-sans: "Inter", "Helvetica", "Arial", sans-serif;
   --font-serif: "Georgia", "serif";
   
-  --color-brand-cream: #F9F7F2;
-  --color-brand-gold: #D4AF37;
+  --color-brand-cream: #FFF5F7;
+  --color-brand-accent: #FC2779;
   --color-brand-dark: #1A1A1A;
 }
 
